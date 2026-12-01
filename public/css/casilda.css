@@ -1,0 +1,355 @@
+body.casilda-page {
+  --casilda-paper: #f4ebdd;
+  --casilda-sand: #e6d2b3;
+  --casilda-ochre: #bb9260;
+  --casilda-sage: #9ba489;
+  --casilda-ink: #59483c;
+  --casilda-serif: Georgia, "Times New Roman", serif;
+  background: var(--casilda-paper);
+  color: var(--casilda-ink);
+}
+
+.casilda-page .site-header {
+  color: #fff;
+}
+
+.casilda-cover {
+  position: relative;
+  overflow: hidden;
+  padding-block: 8rem 3rem;
+}
+
+.casilda-cover-layout,
+.casilda-editorial {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+  gap: clamp(1.75rem, 6vw, 6rem);
+}
+
+.casilda-cover-layout {
+  position: relative;
+  align-items: center;
+}
+
+.casilda-page main h1,
+.casilda-page main h2 {
+  color: var(--casilda-ink);
+  font-family: var(--casilda-serif);
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.03;
+}
+
+.casilda-cover h1 {
+  max-width: 10ch;
+  margin-block: 0.75rem 1.25rem;
+  font-size: 5.5rem;
+}
+
+.casilda-kicker {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.casilda-byline {
+  font-family: var(--casilda-serif);
+  font-size: 1.45rem;
+}
+
+.casilda-format {
+  margin-block-start: 0.6rem;
+  font-size: 0.94rem;
+}
+
+.casilda-poster {
+  display: grid;
+  place-items: center;
+  width: min(100%, 32rem);
+  justify-self: end;
+  text-align: center;
+  background: var(--casilda-sand);
+  border: 1px solid var(--casilda-ochre);
+}
+
+.casilda-poster img,
+.casilda-animation figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.casilda-birds {
+  position: absolute;
+  inset: auto 0 0;
+  height: 3rem;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.casilda-bird {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 2.65rem;
+  height: auto;
+  animation: casilda-flight 18s linear infinite;
+}
+
+/* The pivots are the midpoints of the wing roots in the 500 × 500 viewBox. */
+.casilda-bird #AlaIzq,
+.casilda-bird #AlaDer {
+  transform-box: view-box;
+  animation: casilda-flap 1.35s ease-in-out infinite;
+}
+
+.casilda-bird #AlaIzq {
+  transform-origin: 238px 268px;
+  --wing-up: 5deg;
+  --wing-down: -3deg;
+}
+
+.casilda-bird #AlaDer {
+  transform-origin: 304px 212px;
+  --wing-up: -5deg;
+  --wing-down: 3deg;
+}
+
+@keyframes casilda-flight {
+  from { transform: translate(100vw, 2px); }
+  25% { transform: translate(calc(75vw - 25%), -2px); }
+  50% { transform: translate(calc(50vw - 50%), -5px); }
+  75% { transform: translate(calc(25vw - 75%), -3px); }
+  to { transform: translate(-100%, 2px); }
+}
+
+@keyframes casilda-flap {
+  0%, 100% { transform: rotate(var(--wing-down)); }
+  48% { transform: rotate(var(--wing-up)); }
+}
+
+.casilda-section {
+  position: relative;
+  overflow: clip;
+  padding-block: clamp(2.75rem, 7vw, 6rem);
+  border-block-start: 1px solid #dac8ad;
+}
+
+.casilda-page main h2 {
+  font-size: 2.75rem;
+}
+
+.casilda-editorial p {
+  max-width: 62ch;
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+
+.casilda-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-block-start: 2rem;
+}
+
+.casilda-reserved {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 0.4rem;
+  aspect-ratio: 4 / 3;
+  background: #ecddc6;
+  border-block-end: 1px solid var(--casilda-ochre);
+  text-align: center;
+}
+
+.casilda-reserved span {
+  font: 2rem var(--casilda-serif);
+}
+
+.casilda-reserved p {
+  font-size: 0.84rem;
+}
+
+.casilda-gallery a[data-casilda-art] {
+  display: block;
+}
+
+.casilda-gallery img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: var(--casilda-sand);
+}
+
+.casilda-animation {
+  background: #efe2ce;
+}
+
+.casilda-plant {
+  position: absolute;
+  inset-block-start: var(--plant-top, auto);
+  inset-block-end: var(--plant-bottom, auto);
+  inset-inline-start: var(--plant-left, auto);
+  inset-inline-end: var(--plant-right, auto);
+  width: min(var(--plant-size), clamp(2rem, 5vw, 4.5rem));
+  height: auto;
+  opacity: var(--plant-opacity);
+  pointer-events: none;
+}
+
+.casilda-plant--cover {
+  --plant-size: 12rem;
+  --plant-opacity: 0.6;
+  --plant-bottom: 0.35rem;
+  --plant-left: -1rem;
+  width: min(2.5rem, var(--plant-size));
+}
+
+.casilda-plant--synopsis {
+  --plant-size: 8.5rem;
+  --plant-opacity: 0.44;
+  --plant-top: 0.45rem;
+  --plant-right: -0.5rem;
+}
+
+.casilda-plant--gallery {
+  --plant-size: 10.5rem;
+  --plant-opacity: 0.52;
+  --plant-bottom: 0.4rem;
+  --plant-left: -1.25rem;
+}
+
+.casilda-plant--animation {
+  --plant-size: 7.5rem;
+  --plant-opacity: 0.46;
+  --plant-top: 0.45rem;
+  --plant-right: -0.75rem;
+}
+
+.casilda-plant--contact {
+  --plant-size: 9.75rem;
+  --plant-opacity: 0.54;
+  --plant-bottom: 0.45rem;
+  --plant-right: -1rem;
+}
+
+@media (min-width: 1350px) {
+  .casilda-plant {
+    /* Keep the visible portion inside the gap outside the content column. */
+    width: min(var(--plant-size), calc((100% - var(--container)) / 2 + 0.4rem));
+  }
+
+  .casilda-plant--cover { --plant-bottom: 1.2rem; --plant-left: -1.5rem; }
+  .casilda-plant--synopsis { --plant-top: 1.4rem; }
+  .casilda-plant--gallery { --plant-bottom: 1.35rem; }
+  .casilda-plant--animation { --plant-top: 0.8rem; }
+  .casilda-plant--contact { --plant-bottom: 1.1rem; }
+}
+
+.casilda-areas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.4rem;
+  margin-block: 1.5rem;
+  padding-block: 1rem;
+  border-block: 1px solid var(--casilda-sage);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.casilda-credits div {
+  margin-block: 0.45rem;
+}
+
+.casilda-credits dt,
+.casilda-credits dd {
+  display: inline;
+  margin: 0;
+}
+
+.casilda-credits dt {
+  font-weight: 700;
+}
+
+.casilda-cta {
+  margin-block-start: 0.75rem;
+  background: var(--casilda-ink);
+  color: #fff;
+}
+
+.casilda-cta:hover {
+  background: #41332a;
+  color: #fff;
+}
+
+.casilda-page main :focus-visible,
+.casilda-viewer :focus-visible {
+  outline: 2px solid var(--casilda-ink);
+  outline-offset: 4px;
+}
+
+.casilda-page .site-footer {
+  margin-block-start: 0;
+  color: #fff;
+}
+
+.casilda-page .footer-shell {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.casilda-viewer {
+  max-width: min(94vw, 76rem);
+  max-height: 94dvh;
+  padding: 0.75rem;
+  border: 1px solid var(--casilda-ochre);
+  background: var(--casilda-paper);
+}
+
+.casilda-viewer::backdrop {
+  background: rgba(27, 21, 17, 0.8);
+}
+
+.casilda-viewer form {
+  display: flex;
+  justify-content: flex-end;
+  margin-block-end: 0.5rem;
+}
+
+.casilda-viewer button {
+  min-width: 44px;
+  min-height: 44px;
+  color: var(--casilda-ink);
+  font-size: 1.6rem;
+}
+
+.casilda-viewer img {
+  width: auto;
+  max-width: 100%;
+  max-height: 80dvh;
+  margin-inline: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 950px) {
+  .casilda-cover h1 { font-size: 4.25rem; }
+}
+
+@media (max-width: 700px) {
+  .casilda-cover { padding-block: 6rem 2.5rem; }
+  .casilda-birds { height: 2.5rem; }
+  .casilda-bird { width: 2rem; }
+  .casilda-cover-layout,
+  .casilda-editorial,
+  .casilda-page .footer-shell { grid-template-columns: minmax(0, 1fr); }
+  .casilda-cover h1 { font-size: 3.25rem; }
+  .casilda-page main h2 { font-size: 2.2rem; }
+  .casilda-poster { justify-self: center; }
+  .casilda-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .casilda-plant { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .casilda-birds { display: none; }
+}
