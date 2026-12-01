@@ -404,6 +404,23 @@
 
 .cenizas-wip-page .site-footer {
   --color-text-soft: var(--cenizas-muted);
+  text-align: center;
+}
+
+.cenizas-wip-page .site-footer > .container {
+  max-width: 68rem;
+  margin-inline: auto;
+}
+
+.cenizas-wip-page .footer-shell {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  justify-items: center;
+}
+
+@media (max-width: 640px) {
+  .cenizas-wip-page .footer-shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 /* Paint the existing footer gap without changing its spacing. */
@@ -418,6 +435,7 @@
 
 .cenizas-wip-page .footer-bottom {
   border-top-color: var(--cenizas-line);
+  justify-content: center;
 }
 
 .cenizas-wip-page .site-footer a:is(:hover, :focus-visible) {
