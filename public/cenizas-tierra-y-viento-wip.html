@@ -10,7 +10,7 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
   <link rel="stylesheet" href="css/style.css?v=20261122-wip" />
-  <link rel="stylesheet" href="css/wip-project.css?v=20261201-cover" />
+  <link rel="stylesheet" href="css/wip-project.css?v=20261201-creative" />
 </head>
 <body class="visuales-page wip-project-page cenizas-wip-page">
   <a href="https://wa.me/573143155217" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
@@ -120,13 +120,30 @@
       </div>
     </section>
 
-    <section class="section wip-content-section wip-status" aria-labelledby="cenizas-status-title">
-      <div class="container wip-status-panel">
-        <div>
-          <p class="section-label">Estado de producción</p>
-          <h2 id="cenizas-status-title">En producción</h2>
+    <section class="section wip-content-section wip-creative" aria-labelledby="cenizas-creative-title">
+      <div class="container">
+        <div class="section-heading wip-gallery-heading">
+          <p class="section-label">Proceso creativo</p>
+          <h2 id="cenizas-creative-title">De la idea al movimiento</h2>
         </div>
-        <p>El cortometraje se encuentra en desarrollo visual y pruebas de animación.</p>
+        <div class="wip-creative-grid">
+          <figure class="wip-creative-animation">
+            <div class="wip-creative-video-frame">
+              <video id="cenizas-creative-video" data-src="assets/media/cenizas-tierra-y-fuego/escena-04/escena4-animacion.mp4" autoplay muted loop playsinline aria-label="Prueba animada de María adulta"></video>
+            </div>
+            <figcaption>03. Animación</figcaption>
+          </figure>
+          <div class="wip-creative-stills">
+            <figure>
+              <img src="assets/media/cenizas-tierra-y-fuego/escena-04/escena4-storyboard.png" alt="Storyboard con el boceto de María en el paisaje" width="573" height="478" loading="lazy" decoding="async" />
+              <figcaption>01. Storyboard</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/media/cenizas-tierra-y-fuego/escena-04/escena4-archivo-preparado.png" alt="Archivo de animación con el dibujo de María, su paleta y la línea de tiempo" width="1049" height="882" loading="lazy" decoding="async" />
+              <figcaption>02. Preparación</figcaption>
+            </figure>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -168,6 +185,23 @@
   </footer>
   <script src="js/script.js?v=20260928-video-preload"></script>
   <script>
+    const creativeVideo = document.getElementById("cenizas-creative-video");
+    if (creativeVideo) {
+      const playCreativeVideo = () => {
+        if (!creativeVideo.hasAttribute("src")) creativeVideo.src = creativeVideo.dataset.src;
+        creativeVideo.play().catch(() => {});
+      };
+
+      if ("IntersectionObserver" in window) {
+        new IntersectionObserver(([entry]) => {
+          if (entry.isIntersecting) playCreativeVideo();
+          else creativeVideo.pause();
+        }, { threshold: 0.01 }).observe(creativeVideo);
+      } else {
+        playCreativeVideo();
+      }
+    }
+
     document.addEventListener("DOMContentLoaded", () => {
       const coverVideo = document.getElementById("cenizas-cover-video");
       if (!coverVideo) return;
