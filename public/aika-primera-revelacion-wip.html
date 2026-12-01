@@ -3,16 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="AIKA - La primera revelación, cortometraje de animación 3D en producción de Pictoris Studio." />
+  <meta name="description" content="AIKA, un universo de relatos animados de Pictoris Studio en diálogo con los mitos y paisajes de Colombia. Descubre el primer episodio y la serie en desarrollo." />
+  <meta name="theme-color" content="#0a0711" />
   <title>AIKA - La primera revelación | Pictoris Studio</title>
   <link rel="icon" href="favicon.ico" sizes="any" />
   <link rel="icon" href="favicon.png" type="image/png" sizes="512x512" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
   <link rel="stylesheet" href="css/style.css?v=20261122-wip" />
-  <link rel="stylesheet" href="css/wip-project.css?v=20261122-3" />
+  <link rel="stylesheet" href="css/aika.css?v=20261201-2" />
 </head>
-<body class="visuales-page wip-project-page">
+<body class="aika-page">
   <a href="https://wa.me/573143155217" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
     <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
     <span class="whatsapp-label">WhatsApp</span>
@@ -34,31 +35,79 @@
     </div>
   </header>
 
-  <main>
-    <section class="project-detail-hero">
-      <div class="container project-detail-grid">
-        <div class="project-detail-copy">
-          <span class="detail-kicker">En producción</span>
-          <h1>AIKA - La primera revelación</h1>
-          <p>En un universo primordial, la oscuridad y la primera luz protagonizan un encuentro que transforma el equilibrio de su existencia.</p>
-          <dl class="project-detail-facts">
-            <div><dt><span>Técnica</span></dt><dd><strong>Animación 3D</strong></dd></div>
-            <div><dt><span>Estado</span></dt><dd><strong>En producción</strong></dd></div>
-          </dl>
+  <main id="contenido">
+    <section class="aika-hero" aria-labelledby="aika-title">
+      <div class="container aika-hero-grid">
+        <div class="aika-hero-copy">
+          <p class="aika-eyebrow">Un universo original de Pictoris Studio</p>
+          <h1 id="aika-title">AIKA<span>La primera revelación</span></h1>
+          <h2>Todo comienzo<br>transforma algo.</h2>
+          <p class="aika-intro">Un universo de relatos animados donde las fuerzas de la naturaleza sienten, deciden y se transforman. Una nueva cosmogonía en diálogo con los mitos y paisajes de Colombia.</p>
+          <div class="aika-actions">
+            <a class="aika-button aika-button--primary" href="#episodio">Conocer el primer episodio</a>
+            <a class="aika-text-link" href="#alianzas">Explorar una alianza</a>
+          </div>
+          <p class="aika-hero-note">Animación 2D · Proyecto en desarrollo · Público familiar</p>
         </div>
-        <div class="project-detail-media wip-asset-pending" role="img" aria-label="Imagen principal de AIKA pendiente de recurso autorizado">Imagen principal pendiente de recurso autorizado</div>
+        <figure class="aika-cover">
+          <!-- RECURSO: portada vertical 5:7. Mostrar la ilustración completa, sin recortar personajes ni logotipo. Pendiente de incorporar. -->
+          <div class="aika-placeholder aika-placeholder--cover">
+            <div class="aika-placeholder-label"><span class="aika-media-kind">Portada del proyecto · 5:7</span><strong>La primera revelación</strong><p>Ilustración de la Luz y la Oscuridad.<br>Composición vertical completa.</p><span class="aika-pending">Espacio reservado para la portada</span></div>
+          </div>
+          <figcaption>Dos presencias. Un mundo por comenzar.</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="section wip-gallery" aria-labelledby="aika-gallery-title">
+    <nav class="aika-chapters" aria-label="Explorar AIKA"><div class="container"><span>Dentro de AIKA</span><a href="#episodio">El episodio</a><a href="#universo">El universo</a><a href="#serie">La serie</a><a href="#mirada">La mirada</a><a href="#alianzas">Alianzas</a></div></nav>
+
+    <section class="aika-section" id="episodio" aria-labelledby="episodio-title">
       <div class="container">
-        <div class="section-heading wip-gallery-heading">
-          <p class="section-label">Galería WIP</p>
-          <h2 id="aika-gallery-title">Imágenes del proyecto</h2>
-        </div>
-        <div class="wip-asset-pending wip-gallery-pending" role="status">Galería pendiente de imágenes autorizadas</div>
+        <div class="aika-section-heading aika-split-heading"><div><p class="aika-eyebrow">El primer episodio</p><h2 id="episodio-title">Antes del mundo,<br>un encuentro.</h2></div><p>La Oscuridad Primordial desea permanecer. La Primera Luz necesita descubrir qué puede llegar a existir. Para crear un mundo, ambas deberán transformarse y entregar parte de sí mismas.</p></div>
+        <figure>
+          <!-- RECURSO: reemplazar el placeholder por <video controls preload="none" poster="..."> y pistas de subtítulos. Sin reproducción automática. -->
+          <div class="aika-placeholder aika-placeholder--video"><div class="aika-placeholder-label"><span class="aika-video-mark" aria-hidden="true"></span><span class="aika-media-kind">Video · 16:9</span><strong>La primera revelación</strong><p>Espacio para el avance o la versión inicial del episodio.</p><span class="aika-pending">Video pendiente de incorporar</span></div></div>
+          <figcaption class="aika-video-caption"><span>Una primera mirada al origen de AIKA.</span><span>Material de una obra en desarrollo</span></figcaption>
+        </figure>
+        <dl class="aika-facts"><div><dt>Punto de partida</dt><dd>4 minutos<span>Versión inicial realizada</span></dd></div><div><dt>Próxima versión</dt><dd>7 minutos<span>Duración objetivo del episodio</span></dd></div><div><dt>Lenguaje visual</dt><dd>Animación 2D<span>Ilustración y motion design</span></dd></div><div><dt>Proyección</dt><dd>Webserie<span>Universo narrativo en desarrollo</span></dd></div></dl>
       </div>
     </section>
+
+    <section class="aika-section aika-forces" id="universo" aria-labelledby="universo-title">
+      <div class="container">
+        <div class="aika-section-heading"><p class="aika-eyebrow">Las fuerzas del origen</p><h2 id="universo-title">Diferentes por naturaleza.<br>Esenciales para crear.</h2><p>La vida comienza cuando el impulso de cambiar encuentra una forma de permanecer.</p></div>
+        <div class="aika-character-grid">
+          <article class="aika-character aika-character--light"><figure><div class="aika-placeholder aika-placeholder--character"><div class="aika-placeholder-label"><span class="aika-media-kind">Retrato de personaje · 4:5</span><strong>Primera Luz</strong><p>Diseño antropomórfico actual.<br>Aves, movimiento y luz cálida.</p><span class="aika-pending">Espacio reservado para imagen</span></div></div></figure><div class="aika-character-copy"><span class="aika-character-theme">Impulso · Posibilidad · Movimiento</span><h3>Primera Luz</h3><p>Curiosa y cambiante, puede imaginar lo que todavía no existe. Sus trazos abren caminos, pero necesitan materia para convertirse en un mundo habitable.</p><p class="aika-character-question">Crear también significa aprender a permanecer.</p></div></article>
+          <article class="aika-character aika-character--dark"><figure><div class="aika-placeholder aika-placeholder--character"><div class="aika-placeholder-label"><span class="aika-media-kind">Retrato de personaje · 4:5</span><strong>Oscuridad Primordial</strong><p>Diseño antropomórfico actual.<br>Roca, agua y profundidad serena.</p><span class="aika-pending">Espacio reservado para imagen</span></div></div></figure><div class="aika-character-copy"><span class="aika-character-theme">Materia · Profundidad · Refugio</span><h3>Oscuridad Primordial</h3><p>Estable y reservada, teme abandonar lo que conoce. Puede sostener las formas y darles peso, pero deberá abrirse al cambio para que algo nuevo pueda nacer.</p><p class="aika-character-question">Permanecer también puede ser transformarse.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="aika-section aika-territory" aria-labelledby="territorio-title">
+      <div class="container">
+        <div class="aika-section-heading aika-split-heading"><div><p class="aika-eyebrow">El territorio como protagonista</p><h2 id="territorio-title">Colombia, una forma<br>de imaginar el origen.</h2></div><p>Páramos, montañas, lagunas y bosques inspiran un mundo donde el paisaje es la huella de las decisiones de sus seres. AIKA crece en diálogo con los relatos del país y construye, a partir de ellos, una cosmogonía propia.</p></div>
+        <div class="aika-landscape-grid"><figure class="aika-landscape-main"><div class="aika-placeholder aika-placeholder--landscape"><div class="aika-placeholder-label"><span class="aika-media-kind">Paisaje panorámico · 16:9</span><strong>Un territorio que empieza a vivir</strong><p>Montañas, laguna y páramo en una sola composición.<br>Ilustración por capas con profundidad y atmósfera.</p><span class="aika-pending">Espacio reservado para imagen</span></div></div><figcaption>El paisaje como resultado del encuentro entre Luz y Oscuridad.</figcaption></figure><figure><div class="aika-placeholder aika-placeholder--detail"><div class="aika-placeholder-label"><span class="aika-media-kind">Detalle · 4:3</span><strong>La vida toma forma</strong><p>Vegetación o fauna del universo.</p></div></div><figcaption>Formas, texturas y pequeños descubrimientos.</figcaption></figure><figure><div class="aika-placeholder aika-placeholder--water"><div class="aika-placeholder-label"><span class="aika-media-kind">Detalle · 4:3</span><strong>El agua guarda un comienzo</strong><p>Reflejos, profundidad y niebla.</p></div></div><figcaption>La laguna como umbral hacia otra historia.</figcaption></figure></div>
+      </div>
+    </section>
+
+    <section class="aika-section aika-mother" id="serie" aria-labelledby="serie-title">
+      <div class="container aika-mother-grid">
+        <figure><div class="aika-placeholder aika-placeholder--mother"><div class="aika-placeholder-label"><span class="aika-media-kind">Concepto de la continuación · 4:5</span><strong>El despertar de la Primera Madre</strong><p>Una figura bajo la laguna.<br>La última ave ilumina el agua.</p><span class="aika-pending">Arte conceptual pendiente</span></div></div><figcaption>La Primera Madre · Personaje en desarrollo</figcaption></figure>
+        <div class="aika-mother-copy"><p class="aika-eyebrow">El comienzo de una serie</p><h2 id="serie-title">Un mundo nace.<br>Sus historias continúan.</h2><p>De la última luz y las aguas profundas emerge la Primera Madre, madre de la humanidad. Su despertar abre el siguiente capítulo de AIKA.</p><p>Inspirada principalmente en el relato de Bachué, esta figura se desarrolla desde una ficción original. A través de las historias que contará a sus hijos, la humanidad, el universo se abrirá a nuevas fuerzas naturales, seres míticos y preguntas sobre la existencia.</p><div class="aika-story-path"><div><span>Primer episodio · En desarrollo</span><h3>La primera revelación</h3><p>El encuentro que da origen al mundo.</p></div><div><span>Continuación · Desarrollo narrativo</span><h3>La Primera Madre</h3><p>El nacimiento de la humanidad y de los relatos que la acompañarán.</p></div></div><p class="aika-series-note">Los siguientes relatos están en etapa de investigación y creación.</p></div>
+      </div>
+    </section>
+
+    <section class="aika-section" id="mirada" aria-labelledby="mirada-title">
+      <div class="container">
+        <div class="aika-section-heading aika-split-heading"><div><p class="aika-eyebrow">La mirada de Pictoris Studio</p><h2 id="mirada-title">Personajes cercanos.<br>Un mundo extraordinario.</h2></div><p>Diseños antropomórficos expresivos, formas claras y movimiento cuidado. La dirección artística combina ilustración 2D y motion design estilizado para construir transformaciones fluidas, composiciones precisas y profundidad por capas.</p></div>
+        <div class="aika-process-grid"><figure><div class="aika-placeholder aika-placeholder--process"><div class="aika-placeholder-label"><span class="aika-media-kind">Boceto · 4:3</span><strong>Encontrar el gesto</strong><p>Personajes, siluetas y composición.</p></div></div><figcaption>El dibujo define la intención.</figcaption></figure><figure><div class="aika-placeholder aika-placeholder--process"><div class="aika-placeholder-label"><span class="aika-media-kind">Arte por capas · 4:3</span><strong>Construir la atmósfera</strong><p>Color, materia y profundidad.</p></div></div><figcaption>La ilustración construye el mundo.</figcaption></figure><figure><div class="aika-placeholder aika-placeholder--process"><div class="aika-placeholder-label"><span class="aika-media-kind">Video de proceso · 4:3</span><strong>Dar vida al cambio</strong><p>La misma escena en movimiento.</p></div></div><figcaption>La animación hace visible la transformación.</figcaption></figure></div>
+        <div class="aika-creative-note"><span class="aika-small-spark" aria-hidden="true">✦</span><p>El cambio exige dejar algo atrás. Encontrar un equilibrio permite que esa transformación abra espacio a algo nuevo.</p><span class="aika-eyebrow">El hilo que conecta las historias de AIKA</span></div>
+      </div>
+    </section>
+
+    <section class="aika-section aika-audience" aria-labelledby="publico-title"><div class="container aika-audience-grid"><div><p class="aika-eyebrow">Para imaginar en compañía</p><h2 id="publico-title">Historias para distintas<br>formas de mirar.</h2><p>AIKA se concibe para un público familiar e intergeneracional: imágenes que despiertan curiosidad y preguntas que pueden acompañar a cada espectador de una manera diferente.</p><p>El proyecto contempla su circulación en espacios culturales y colegios, como una invitación artística a conversar sobre relatos de origen, territorio, cooperación y transformación.</p><span class="aika-audience-note">Propuesta de mediación educativa en desarrollo</span></div><figure><div class="aika-placeholder aika-placeholder--audience"><div class="aika-placeholder-label"><span class="aika-media-kind">Ilustración narrativa · 4:3</span><strong>La humanidad escucha</strong><p>La Primera Madre comparte una historia con sus hijos.<br>Una escena cálida de encuentro y descubrimiento.</p><span class="aika-pending">Espacio reservado para imagen</span></div></div></figure></div></section>
+
+    <section class="aika-section aika-alliance" id="alianzas" aria-labelledby="alianzas-title"><div class="container"><div class="aika-alliance-top"><div><p class="aika-eyebrow">Alianzas y desarrollo</p><h2 id="alianzas-title">El próximo comienzo<br>se construye en equipo.</h2></div><p>Pictoris Studio busca aliados para desarrollar la versión de siete minutos del primer episodio y consolidar las bases narrativas y visuales de la serie.</p></div><div class="aika-goals"><div><h3>Desarrollar la historia</h3><p>Guion y animatic del episodio ampliado, con una transición hacia la Primera Madre.</p></div><div><h3>Elevar la realización</h3><p>Refinamiento visual, animación, música, voces, diseño sonoro y acabado.</p></div><div><h3>Abrir el universo</h3><p>Desarrollo de la serie y exploración de su circulación cultural y educativa.</p></div></div><div class="aika-contact-row"><p>Patrocinio · Coproducción · Alianzas culturales · Apoyo técnico</p><a class="aika-button aika-button--gold" href="https://wa.me/573143155217?text=Hola%2C%20quisiera%20conocer%20las%20posibilidades%20de%20alianza%20para%20AIKA." target="_blank" rel="noopener noreferrer">Conversar sobre AIKA</a></div></div></section>
   </main>
 
   <footer class="site-footer">
@@ -66,7 +115,7 @@
       <div class="footer-shell">
         <div class="footer-brand"><a href="index.html" class="footer-logo">PICTORIS STUDIO</a><p class="footer-description">Visuales, experiencias y marketing visual para marcas, artistas y proyectos que necesitan verse claros, atractivos y memorables.</p></div>
         <div class="footer-links-group"><h3>Mapa del sitio</h3><ul><li><a href="index.html">Visuales</a></li><li><a href="experiencias.html">Experiencias</a></li><li><a href="marketing.html">Marketing</a></li></ul></div>
-        <div class="footer-contact"><h3>Contacto</h3><p>+57 314 315 5217</p><p>Tunja · Boyacá · Colombia</p></div>
+        <div class="footer-contact"><h3>Contacto</h3><p><a href="tel:+573143155217">+57 314 315 5217</a></p><p>Colombia</p></div>
       </div>
       <div class="footer-bottom"><p>© 2026 Pictoris Studio. Todos los derechos reservados.</p></div>
     </div>
