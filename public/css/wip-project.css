@@ -184,6 +184,30 @@
   filter: saturate(1.08) contrast(1.06);
 }
 
+.cenizas-wip-page .wip-cover-media {
+  display: block;
+  align-self: stretch;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.cenizas-wip-page .wip-cover-media::before,
+.cenizas-wip-page .wip-cover-media::after {
+  content: none;
+}
+
+.cenizas-wip-page .wip-cover-video {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  min-height: 0;
+}
+
 .wip-process-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -329,6 +353,75 @@
 
 .wip-gallery-pending {
   min-height: 260px;
+}
+
+.cenizas-wip-page {
+  --cenizas-ink: #151323;
+  --cenizas-muted: #4b4656;
+  --cenizas-pink-text: #a01978;
+  --cenizas-line: #e3dfe7;
+}
+
+.cenizas-wip-page :is(.wip-content-section, .site-footer) {
+  background: #ffffff;
+  border-top-color: var(--cenizas-line);
+  color: var(--cenizas-ink);
+}
+
+.cenizas-wip-page .wip-synopsis {
+  border-top-color: transparent;
+}
+
+.cenizas-wip-page :is(.wip-content-section, .site-footer) :is(h2, h3, figcaption strong, .footer-logo) {
+  color: var(--cenizas-ink);
+}
+
+.cenizas-wip-page :is(.wip-lead, .wip-status-panel > p, .wip-trajectory-intro > p, .wip-milestone-card p) {
+  color: var(--cenizas-muted);
+}
+
+.cenizas-wip-page .wip-content-section :is(.section-label, .wip-character-card figcaption span, .wip-milestone-card > span) {
+  color: var(--cenizas-pink-text);
+}
+
+.cenizas-wip-page :is(.wip-character-card, .wip-process-card, .wip-status-panel, .wip-milestone-card) {
+  background: #f8f7fa;
+  border-color: var(--cenizas-line);
+}
+
+.cenizas-wip-page .wip-status-panel {
+  border-left-color: #ea45be;
+}
+
+.cenizas-wip-page .wip-milestone-card {
+  border-top-color: #ea45be;
+}
+
+.cenizas-wip-page .wip-character-card figcaption {
+  background: #ffffff;
+  border-top-color: var(--cenizas-line);
+}
+
+.cenizas-wip-page .site-footer {
+  --color-text-soft: var(--cenizas-muted);
+}
+
+/* Paint the existing footer gap without changing its spacing. */
+.cenizas-wip-page .site-footer::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 calc(100% + 1px);
+  height: 2rem;
+  background: #ffffff;
+  pointer-events: none;
+}
+
+.cenizas-wip-page .footer-bottom {
+  border-top-color: var(--cenizas-line);
+}
+
+.cenizas-wip-page .site-footer a:is(:hover, :focus-visible) {
+  color: var(--cenizas-pink-text);
 }
 
 @media (max-width: 900px) {
