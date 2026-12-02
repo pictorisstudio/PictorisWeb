@@ -396,7 +396,7 @@ document.addEventListener("DOMContentLoaded", () => {
      LAZY LOAD DE VIDEOS
   ============================================ */
   const lazyVideos = document.querySelectorAll(
-    "video[preload='metadata']:not(.hero-video-element), video[preload='none']"
+    "video[preload='metadata']:not(.hero-video-element):not([data-playback='manual']), video[preload='none']:not([data-playback='manual'])"
   );
 
   if (lazyVideos.length > 0) {
