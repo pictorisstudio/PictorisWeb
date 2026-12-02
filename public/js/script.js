@@ -403,6 +403,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const prepareVideo = (video) => {
       if (video.dataset.videoPrepared === "true") return;
       video.dataset.videoPrepared = "true";
+      video.querySelectorAll('source[data-src]').forEach((source) => {
+        source.src = source.dataset.src;
+      });
       video.preload = "metadata";
       video.load();
     };

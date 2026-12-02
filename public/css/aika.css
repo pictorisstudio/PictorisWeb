@@ -76,6 +76,16 @@ body.aika-page {
 .aika-forces { background: transparent; }
 .aika-character-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
 .aika-character { min-width: 0; }
+.aika-character > figure { position: relative; height: clamp(300px, 34vw, 420px); overflow: hidden; }
+.aika-character-image { display: block; width: 100%; height: 100%; object-fit: contain; }
+.aika-character--dark .aika-character-image { position: absolute; left: 50%; width: auto; max-width: none; transform: translateX(-50%); }
+.aika-trailer-shell { aspect-ratio: 16 / 9; background: #0a0711; }
+.aika-trailer-start { position: relative; display: block; width: 100%; height: 100%; padding: 0; color: #fff; }
+.aika-trailer-start > img { width: 100%; height: 100%; object-fit: cover; }
+.aika-trailer-play { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .75rem; background: #0a071138; font-size: 1.1rem; font-weight: 600; text-shadow: 0 2px 8px #000; }
+.aika-trailer-play .aika-video-mark { margin: 0; width: 60px; height: 60px; background: #0a0711bb; border-color: #e2cd89; }
+.aika-trailer-play .aika-video-mark::after { margin: 3px; }
+.aika-trailer-video { width: 100%; height: 100%; display: block; }
 .aika-placeholder--character { aspect-ratio: 4 / 3.5; }
 .aika-character--light .aika-placeholder { background: radial-gradient(ellipse at center, #9b712619, transparent 72%); }
 .aika-character--light .aika-media-kind { color: #d8bc80; }

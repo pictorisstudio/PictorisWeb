@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ver3Audiovisuales" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+
+      .cls-1, .cls-2 {
+        fill: none;
+        stroke: #3650cf;
+      }
+
+      .cls-3 {
+        fill: #3650cf;
+      }
+
+      .cls-2 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+  <rect class="cls-1" x="13.75" y="26.74" width="72.5" height="46.53" rx="7.59" ry="7.59"/>
+  <rect class="cls-3" x="20.84" y="61.24" width="44" height="2" rx="1" ry="1"/>
+  <path class="cls-3" d="M58.47,30.74h-29.94c-4.7,0-8.53,3.83-8.53,8.53v7.94c0,4.7,3.83,8.53,8.53,8.53h29.94c4.7,0,8.53-3.83,8.53-8.53v-7.94c0-4.7-3.83-8.53-8.53-8.53ZM50.28,44.7l-9.23,5.67c-.32.19-.67.29-1.02.29-.33,0-.65-.08-.96-.25-.63-.35-1-.99-1-1.71v-11.34c0-.72.37-1.36,1-1.71.63-.35,1.37-.34,1.98.04l9.23,5.67c.58.36.93.98.93,1.67s-.35,1.31-.93,1.67Z"/>
+  <g>
+    <rect class="cls-2" x="65.94" y="57.17" width="10.12" height="10.12" transform="translate(64.8 -31.98) rotate(45)"/>
+    <polygon class="cls-3" points="71 55.08 71 62.24 78.16 62.24 71 55.08"/>
+    <polygon class="cls-3" points="71 69.31 71 62.16 63.84 62.16 71 69.31"/>
+  </g>
+</svg>

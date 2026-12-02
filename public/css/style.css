@@ -1227,6 +1227,22 @@ body {
   stroke-linejoin: round;
 }
 
+body.visuales-page .service-card .service-icon.service-icon--custom,
+body.visuales-page .service-card:hover .service-icon.service-icon--custom {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.service-icon--custom img {
+  display: block;
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+}
+
 .service-icon small {
   position: absolute;
   right: -0.45rem;
