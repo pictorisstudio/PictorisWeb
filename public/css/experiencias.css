@@ -82,23 +82,9 @@ body {
   display: none;
 }
 
-.exp-hero-panel-inner,
-.exp-media,
-.exp-info,
-.exp-showcase-featured:hover .exp-info,
-.exp-showcase-link:hover .exp-info {
+.exp-hero-panel-inner {
   background: #120e20;
   border-color: rgba(234, 69, 190, 0.20);
-}
-
-.exp-showcase-featured:hover .exp-media,
-.exp-showcase-featured:hover .exp-info,
-.exp-showcase-link:hover .exp-media,
-.exp-showcase-link:hover .exp-info {
-  border-color: rgba(54, 80, 207, 0.44);
-  box-shadow:
-    0 28px 62px rgba(0, 0, 0, 0.42),
-    0 0 26px rgba(54, 80, 207, 0.16);
 }
 
 .exp-kicker,
@@ -112,11 +98,6 @@ body {
   background: rgba(234, 69, 190, 0.14);
   border-color: rgba(234, 69, 190, 0.32);
   color: #ece6ff;
-}
-
-.exp-showcase:nth-child(even) .exp-info,
-.exp-showcase:nth-child(even) .exp-media {
-  border-color: rgba(54, 80, 207, 0.24);
 }
 
 .exp-hero-bg {
@@ -412,8 +393,13 @@ body {
 .exp-showcase {
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(340px, 0.9fr);
-  gap: 1.5rem;
   align-items: stretch;
+  overflow: hidden;
+  border: 1px solid rgba(234, 69, 190, 0.30);
+  border-radius: 24px;
+  background: #151124;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.26);
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
 }
 
 .exp-showcase + .exp-showcase {
@@ -436,38 +422,27 @@ body {
   margin-top: 1.4rem;
 }
 
-.exp-showcase-featured .exp-media,
-.exp-showcase-featured .exp-info,
-.exp-showcase-link .exp-media,
-.exp-showcase-link .exp-info {
-  transition:
-    transform var(--transition),
-    border-color var(--transition),
-    box-shadow var(--transition),
-    background var(--transition);
-}
-
-.exp-showcase-featured:hover .exp-media,
-.exp-showcase-featured:hover .exp-info,
-.exp-showcase-link:hover .exp-media,
-.exp-showcase-link:hover .exp-info {
-  transform: translateY(-6px);
-  border-color: rgba(108, 59, 255, 0.28);
-  box-shadow:
-    0 28px 62px rgba(0, 0, 0, 0.42),
-    0 0 26px rgba(108, 59, 255, 0.12);
-}
-
-.exp-showcase-featured:hover .exp-info,
-.exp-showcase-link:hover .exp-info {
-  background:
-    linear-gradient(180deg, rgba(24, 18, 43, 0.98), rgba(12, 9, 22, 1));
+@media (hover: hover) {
+  .exp-showcase-link:hover {
+    transform: translateY(-4px);
+    border-color: rgba(98, 231, 255, 0.46);
+    box-shadow: 0 20px 44px rgba(0, 0, 0, 0.34), 0 0 18px rgba(54, 80, 207, 0.16);
+  }
 }
 
 .exp-showcase-link:focus-visible {
-  outline: 2px solid var(--color-accent);
-  outline-offset: 8px;
-  border-radius: 24px;
+  outline: 2px solid #f3a6de;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .exp-showcase {
+    transition: none;
+  }
+
+  .exp-showcase-link:hover {
+    transform: none;
+  }
 }
 
 .exp-showcase-reverse {
@@ -485,9 +460,8 @@ body {
 .exp-media,
 .exp-info {
   position: relative;
-  border-radius: 24px;
+  min-width: 0;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .exp-media {
@@ -496,7 +470,6 @@ body {
     radial-gradient(circle at 20% 20%, rgba(108, 59, 255, 0.18), transparent 28%),
     radial-gradient(circle at 82% 28%, rgba(45, 140, 255, 0.12), transparent 22%),
     linear-gradient(180deg, #181126 0%, #0c0916 100%);
-  box-shadow: var(--shadow-card);
 }
 
 .exp-video {
@@ -506,11 +479,6 @@ body {
   height: 100%;
   object-fit: cover;
   display: block;
-  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.exp-showcase:hover .exp-video {
-  transform: scale(1.03);
 }
 
 .exp-media-overlay {
@@ -622,7 +590,6 @@ body {
   padding: 2rem 1.8rem;
   background:
     linear-gradient(180deg, rgba(19, 15, 34, 0.96), rgba(11, 9, 20, 0.99));
-  box-shadow: var(--shadow-card);
 }
 
 .exp-kicker {
@@ -884,12 +851,14 @@ body {
 
   .exp-media {
     min-height: 240px;
+  }
+
+  .exp-showcase {
     border-radius: 20px;
   }
 
   .exp-info {
     padding: 1.2rem 1rem 1.25rem;
-    border-radius: 20px;
   }
 
   .exp-info h2 {
@@ -947,11 +916,6 @@ body {
   background: #120e20;
 }
 
-.exp-showcase-featured:hover .exp-info,
-.exp-showcase-link:hover .exp-info {
-  background: #120e20;
-}
-
 .hero-overlay {
   background:
     linear-gradient(90deg, rgba(7, 5, 13, 0.66) 0%, rgba(7, 5, 13, 0.34) 48%, rgba(7, 5, 13, 0.16) 100%),
@@ -972,8 +936,6 @@ body {
   display: none;
 }
 
-.exp-media,
-.exp-info,
 .exp-hero-panel-inner,
 .exp-cap-card {
   border-color: rgba(234, 69, 190, 0.30);
@@ -981,17 +943,6 @@ body {
     0 24px 58px rgba(0, 0, 0, 0.36),
     0 0 28px rgba(54, 80, 207, 0.12),
     0 0 34px rgba(234, 69, 190, 0.08);
-}
-
-.exp-showcase-featured:hover .exp-media,
-.exp-showcase-featured:hover .exp-info,
-.exp-showcase-link:hover .exp-media,
-.exp-showcase-link:hover .exp-info {
-  border-color: rgba(98, 231, 255, 0.46);
-  box-shadow:
-    0 28px 62px rgba(0, 0, 0, 0.40),
-    0 0 30px rgba(54, 80, 207, 0.24),
-    0 0 42px rgba(234, 69, 190, 0.14);
 }
 
 .exp-kicker,
@@ -1010,10 +961,6 @@ body {
 .exp-media .project-video,
 .hero-video-element {
   filter: saturate(1.14) contrast(1.08) brightness(1.08);
-}
-
-.exp-showcase-link:hover .project-video {
-  filter: saturate(1.22) contrast(1.1) brightness(1.12);
 }
 
 .exp-info,

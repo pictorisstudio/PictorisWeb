@@ -80,47 +80,37 @@ body.casilda-page {
 }
 
 .casilda-birds {
-  position: absolute;
-  inset: auto 0 0;
-  height: 3rem;
-  overflow: hidden;
+  position: relative;
+  width: min(7.5rem, 100%);
+  margin-top: 18px;
+  margin-left: auto;
   pointer-events: none;
 }
 
 .casilda-bird {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 2.65rem;
+  display: block;
+  width: 100%;
   height: auto;
-  animation: casilda-flight 18s linear infinite;
+  transform: scaleX(-1);
 }
 
 /* The pivots are the midpoints of the wing roots in the 500 × 500 viewBox. */
 .casilda-bird #AlaIzq,
 .casilda-bird #AlaDer {
   transform-box: view-box;
-  animation: casilda-flap 1.35s ease-in-out infinite;
+  animation: casilda-flap 0.25s ease-in-out infinite;
 }
 
 .casilda-bird #AlaIzq {
-  transform-origin: 238px 268px;
-  --wing-up: 5deg;
-  --wing-down: -3deg;
+  transform-origin: 237.9px 268.4px;
+  --wing-up: 31deg;
+  --wing-down: -23deg;
 }
 
 .casilda-bird #AlaDer {
-  transform-origin: 304px 212px;
-  --wing-up: -5deg;
-  --wing-down: 3deg;
-}
-
-@keyframes casilda-flight {
-  from { transform: translate(100vw, 2px); }
-  25% { transform: translate(calc(75vw - 25%), -2px); }
-  50% { transform: translate(calc(50vw - 50%), -5px); }
-  75% { transform: translate(calc(25vw - 75%), -3px); }
-  to { transform: translate(-100%, 2px); }
+  transform-origin: 304.1px 212.4px;
+  --wing-up: -27deg;
+  --wing-down: 24deg;
 }
 
 @keyframes casilda-flap {
@@ -338,8 +328,7 @@ body.casilda-page {
 
 @media (max-width: 700px) {
   .casilda-cover { padding-block: 6rem 2.5rem; }
-  .casilda-birds { height: 2.5rem; }
-  .casilda-bird { width: 2rem; }
+  .casilda-birds { width: min(5.75rem, 100%); }
   .casilda-cover-layout,
   .casilda-editorial,
   .casilda-page .footer-shell { grid-template-columns: minmax(0, 1fr); }
